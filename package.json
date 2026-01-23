@@ -1,0 +1,23 @@
+{
+  "name": "swag-labs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "login.spec.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/touhid1/Swag_Labs_Automation_Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/touhid1/Swag_Labs_Automation_Project/issues"
+  },
+  "homepage": "https://github.com/touhid1/Swag_Labs_Automation_Project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^25.0.10"
+  }
+}
