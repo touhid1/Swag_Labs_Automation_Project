@@ -10,8 +10,8 @@ test('Checkout flow', async ({ page }) => {
   await page.click('.shopping_cart_link');
   await page.click('#checkout');
 
-  await page.fill('#first-name', 'Test');
-  await page.fill('#last-name', 'User');
+  await page.fill('#first-name', 'Touhidul');
+  await page.fill('#last-name', 'Islam');
   await page.fill('#postal-code', '1234');
   await page.click('#continue');
 

@@ -14,24 +14,6 @@ The goal is to automate core user journeys and verify multiple functional, negat
 
 ---
 
-## 📂 Project Structure
-
-tests/
-│
-├── 01_pageLoad.spec.ts
-├── 02_login_all_users.spec.ts
-├── 03_add_all_products.spec.ts
-├── 04_cart_verification.spec.ts
-├── 05_sort_and_nth_product.spec.ts
-├── 06_item_details_verification.spec.ts
-├── 07_checkout_flow.spec.ts
-├── 08_logout.spec.ts
-├── 09_responsive.spec.ts
-
-
-Each requirement is handled in a **separate test file** for better readability and maintainability.
-
----
 
 ## ✅ Covered Test Scenarios
 
