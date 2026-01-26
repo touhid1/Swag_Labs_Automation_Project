@@ -3,8 +3,8 @@ const { expect } = require('@playwright/test');
 class ProductsPage {
   constructor(page) {
     this.page = page;
-    this.productItems = '.inventory_item';        // প্রোডাক্ট আইটেম selector
-    this.addToCartButtons = 'button:has-text("Add to cart")'; // Add to Cart button selector
+    this.productItems = '.inventory_item';       
+    this.addToCartButtons = 'button:has-text("Add to cart")';
   }
 
   async isLoaded() {
